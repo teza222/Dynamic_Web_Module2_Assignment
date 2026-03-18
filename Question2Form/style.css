@@ -1,0 +1,98 @@
+
+/* Styling Form */
+form {
+  max-width: 600px; 
+  margin: 20px auto;
+  padding: 15px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-family: Arial, sans-serif;
+  background-color: #f9f9f9;
+}
+
+fieldset {
+  border: 1px solid #aaa;
+  padding: 15px;
+  margin-bottom: 20px;
+  border-radius: 4px;
+}
+
+legend {
+  font-weight: bold;
+  font-size: 1.1em;
+  padding: 0 5px;
+}
+
+/* Label */
+.form-row {
+  display: grid;
+  grid-template-columns: 180px 1fr; 
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+h2 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.form-row label {
+  font-weight: bold;
+  margin-right: 10px;
+}
+
+.form-row input,
+.form-row select {
+  width: 100%;
+  padding: 6px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+/* Payment */
+.payment-options {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 10px;
+}
+
+.payment-options label {
+  font-weight: normal;
+}
+
+/* Greyed-out Card Option */
+input:disabled {
+  background-color: #ddd;
+  color: #666;
+  border: 1px solid #aaa;
+}
+
+/* Smooth toggle for shipping fields */
+#shippingFields {
+  max-height: 0;
+  overflow: hidden;
+  opacity: 0;
+  transition: all 0.5s ease;
+}
+
+#shippingFields.show {
+  max-height: 500px;
+  opacity: 1;
+}
+
+
+/* Submit button styling */
+button {
+  background-color: #0078d7;
+  color: white;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #005a9e;
+}

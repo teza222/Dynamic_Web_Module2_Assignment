@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Json to Data Table</title>
+  <link rel="stylesheet" href="https://cdn.datatables.net/2.3.7/css/dataTables.dataTables.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/moment.js/2.30.1/moment.min.js"></script>
+  <script src="https://cdn.datatables.net/2.3.7/js/dataTables.js"></script>
+
+</head>
+
+<body>
+  <table id="mTable" class="display">
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>First Name</th>
+        <th>Last Name</th>
+        <th>Age</th>
+        <th>Department</th>
+        <th>Salary</th>
+      </tr>
+    </thead>
+  </table>
+
+
+  <script>
+    new DataTable('#mTable', {
+      ajax: {
+        url: 'mockJson.json',
+        dataSrc: 'employees'
+      },
+      columns: [
+        { data: 'id' },
+        { data: 'firstName' },
+        { data: 'lastName' },
+        { data: 'age' },
+        { data: 'department' },
+        { data: 'salary' }
+      ]
+    });
+  </script>
+</body>
+
+</html>
