@@ -1,0 +1,96 @@
+li {
+    list-style: none;
+    border-radius: 5px;
+    padding: 10px;
+    margin: 10px 0;
+    background-color: #dbdbdb;
+    height: 80px;
+    justify-content: space-between;
+    columns: 2;
+
+}
+
+h1 {
+    font-size: 50px;
+    font-weight: bold;
+    margin-left: 40px;
+    color: #333;
+}
+
+p {
+    margin: 0;
+    font-size: 25px;
+    color: #333;
+}
+
+ul :hover {
+    background-color: #686565;
+}
+
+#demo {
+    display: block;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 20px;
+    width: 50%;
+}
+
+#top {
+    margin-left: 40px;
+    display: block;
+    flex-direction: column;
+    align-items: center;
+    width: 50%;
+
+}
+
+#total-salary {
+    font-size: 30px;
+    font-weight: bold;
+    color: #333;
+    border-radius: 10px;
+    padding: 10px;
+    margin: 10px 0;
+    margin-top: 60px;
+    background-color: #000000;
+    color: white;
+    width: 90%;
+    text-align: center;
+}
+
+#delete-btn {
+    background-color: #ff4d4d;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 5px 10px;
+    cursor: pointer;
+    margin: 10px 0;
+    width: 100px;
+    text-align: center;
+    height: 50px;
+}
+
+#search-box {
+    padding: 10px;
+    width: 300px;
+    margin-bottom: 20px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+button {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 20px;
+    cursor: pointer;
+    margin: 10px 0;
+    width: 200px;
+    text-align: center;
+    margin: 10px;
+}
+
+
+
